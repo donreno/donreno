@@ -1,13 +1,14 @@
-# 👋 Hi, I'm [Renato San Martin](https://www.linkedin.com/in/renato-san-martin-37306017/)  
+# 👋 Hi, I'm [Renato San Martin](https://www.linkedin.com/in/renato-san-martin/)  
 
-### 💻 Senior Software Engineer | Scrum Master | Zerofox | Santiago, Chile 🇨🇱  
+### 💻 | Time Off, Santiago, Chile 🇨🇱  
 
 Passionate about building scalable systems, optimizing performance, and navigating the ever-evolving tech landscape.  
 
 ---
 
 ## ⚡ Tech Stack  
-- 🚀 **Languages:** Java | Golang | Python 
+- 🚀 **Languages:** Java | Golang | Python
+- 🤖 **AI/Agents:** Claude Code / Cursor | Pydantic AI | Other AI SDKs, tools, skills, mcp.
 - ☁️ **Cloud & Infra:** Docker | Kubernetes | GCP | AWS | Nomad 
 - 🗂️ **Data Engineering**: Apache Airflow | Superset | Trino | BigQuery
 
@@ -20,11 +21,8 @@ Passionate about building scalable systems, optimizing performance, and navigati
 - 🏋️‍♂️ **Work(out) & Eat** – a perfect balance. 🍔  
 - 🍺 **Social Drinker** – coffee, mate, beer? Count me in!  
 - 🥾 **Hiker** – mountains > city streets.  
-- 🌎 **Aspiring World Domination Strategist** (failing gracefully).  
 
 ---
-
-💬 Let’s connect and talk tech, gaming, or world conquest! 🚀  
 
 ### [💾 My updated resume](https://github.com/donreno/resume/blob/dc2064129b585ea7db909dd6851a85920296ff5c/resume%20-%20rsanmartin.pdf)
 
