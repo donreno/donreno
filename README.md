@@ -1,43 +1,39 @@
-# 👋 Hi, I'm [Renato San Martin](https://www.linkedin.com/in/renato-san-martin/)  
+<h1 align="center">Renato San Martin</h1>
 
-### 💻 | Time Off, Santiago, Chile 🇨🇱  
+<p align="center">
+  <b>Senior Backend Engineer · Tech Lead</b> · 18+ years · Santiago, Chile 🇨🇱 · Remote-friendly
+</p>
 
-Passionate about building scalable systems, optimizing performance, and navigating the ever-evolving tech landscape.  
+<p align="center">
+  <a href="https://www.linkedin.com/in/renato-sanmartin/"><img src="https://img.shields.io/badge/LinkedIn-renato--sanmartin-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://thegoblinforge.dev"><img src="https://img.shields.io/badge/Portfolio-thegoblinforge.dev-2E7D32" alt="Portfolio"></a>
+  <a href="https://github.com/thegoblinforge"><img src="https://img.shields.io/badge/GitHub-thegoblinforge-181717?logo=github" alt="The Goblin Forge"></a>
+</p>
 
----
+I build backend systems, APIs, and the distributed parts that hold real products together. Lately that means production AI agents on Cloudflare.
 
-## ⚡ Tech Stack  
-- 🚀 **Languages:** Java | Golang | Python
-- 🤖 **AI/Agents:** Claude Code / Cursor | Pydantic AI | Other AI SDKs, tools, skills, mcp.
-- ☁️ **Cloud & Infra:** Docker | Kubernetes | GCP | AWS | Nomad 
-- 🗂️ **Data Engineering**: Apache Airflow | Superset | Trino | BigQuery
+Right now I'm a senior engineer (contract) on a Product Lifecycle Management platform for manufacturing. The stack is legacy Struts and Spring plus a React/Nx front end, and every change I ship goes through AI-assisted workflows with formal verification.
 
----
+## 🔨 What I'm building
 
-## 🎮 Beyond the Code  
+| Project | What it is | Built with |
+|---|---|---|
+| [**Puduchat**](https://thegoblinforge.dev/crafts/puduchat) | Spanish-native AI chatbot for SMBs: RAG over a business's own site and docs, hybrid vector + full-text search with a reranker, form filling, human handoff | Cloudflare Workers · Agents SDK (one Durable Object per conversation) · D1/FTS5 · Vectorize · Workflows · Workers AI · TanStack Start |
+| [**goblin-stack**](https://github.com/thegoblinforge/goblin-stack) | Claude Code plugin, a lighter fork of pstack: **~16KB of skill text per task instead of 58KB**, about 25% cheaper and faster, same quality checks passed | Claude Code plugins · Sonnet / Haiku |
 
-- 🎮 **Casual Gamer** – because life needs boss battles.  
-- 🗣️ **Language Learner** – human and programming alike.  
-- 🏋️‍♂️ **Work(out) & Eat** – a perfect balance. 🍔  
-- 🍺 **Social Drinker** – coffee, mate, beer? Count me in!  
-- 🥾 **Hiker** – mountains > city streets.  
+More in [The Goblin Forge](https://thegoblinforge.dev), my one-person workshop for side projects.
 
----
+## 🧰 Stack
 
-### [💾 My updated resume](https://github.com/donreno/resume/blob/dc2064129b585ea7db909dd6851a85920296ff5c/resume%20-%20rsanmartin.pdf)
+- **Languages:** Go · Java / Spring · TypeScript · Python
+- **AI & agents:** Cloudflare Agents SDK · Workers AI · RAG / hybrid search · Claude Code · Pydantic AI
+- **Cloud & infra:** Cloudflare Workers · GCP · Kubernetes · Docker · Kafka
+- **Data:** BigQuery · Airflow · Superset · Trino
 
+## 📍 Where I've been
 
-<!--
-**donreno/donreno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**ZeroFox** (threat-intel data pipelines, RCA coordinator) · **Evernote** (core Java monolith, on-call) · **Falabella Financiero** (Tech Lead, Go + Kafka microservices for banking)
 
-Here are some ideas to get you started:
+## 🥾 Off the clock
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hiking (mountains over city streets) · gaming · learning languages, human and programming · coffee, mate or beer.
